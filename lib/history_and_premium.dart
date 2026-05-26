@@ -177,7 +177,7 @@ class PremiumPackages extends StatelessWidget {
                 const SizedBox(height: 24),
                 AnimatedPremiumButton(
                   text: 'UPGRADE NOW',
-                  onPressed: () => launchUrl(Uri.parse('https://wa.me/50766665555?text=Hello,%20I%20want%20to%20upgrade%20my%20business%20profile.')),
+                  onPressed: () => launchUrl(Uri.parse('https://wa.me/50760338116?text=Hello,%20I%20want%20to%20upgrade%20my%20business%20profile.')),
                 ),
               ],
             ),
